@@ -1,0 +1,38 @@
+{
+ "repo": "sparkainlp-x/planet-live-meter",
+ "date": "2026-12-31",
+ "prereg_sha256": "25c2848f79c4fd363eb3f3b449a2cfbb974da90122531b01faa1ccf47386d0f5",
+ "sealed_seed_sha256": "b7eb9b1244910c01be17d53176549cbe3b04b73ee2508305d936eca327ea29a6",
+ "game_public_link": null,
+ "game_note": "Muse Space planet-live-meter not yet shared; Jean Share/Publish tap needed",
+ "scores": {
+  "base": {
+   "22101": "19/20",
+   "22102": "20/20"
+  },
+  "repair": {
+   "22201": "7/8",
+   "22202": "7/8"
+  }
+ },
+ "files": [
+  "CITATION.cff",
+  "PM_REVIEW.md",
+  "PREREG.md",
+  "README.md",
+  "SUMMARY.md",
+  "ablations/README.md",
+  "claims_matrix.md",
+  "make100.py",
+  "meter.py",
+  "repair.py",
+  "replication-kit/README.md",
+  "replication-kit/REPORT-TEMPLATE.md",
+  "replication-kit/SEED-COMMITMENT.md",
+  "replication-kit/run_replication.py",
+  "replication-kit/test_replication.py",
+  "results.json",
+  "results_repair.json",
+  "test_meter.py"
+ ]
+}

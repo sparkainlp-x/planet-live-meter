@@ -1,0 +1,90 @@
+{
+ "22201": {
+  "passed": 7,
+  "total": 8,
+  "checks": {
+   "R1_hard_gated_ungated": true,
+   "R2_learned_random_hard": true,
+   "R3_switching_regret": true,
+   "R4_hebbian_bounded": true,
+   "R5_rescaling_invariant": false,
+   "R6_leakage_monotone": true,
+   "R7_moe_between": true,
+   "R8_overshoot_drops": true
+  },
+  "values": {
+   "hard_gated": 15.725,
+   "hard_ungated": -63.74999999999999,
+   "learned_hard": 0.8416666666666667,
+   "random_best": 0.5177083333333333,
+   "regrets": {
+    "always_closure": 0.01067583814390284,
+    "never": 0.4773175032128888,
+    "switching": 0.0
+   },
+   "hebbian_base": 0.37578174094361133,
+   "hebbian_bounded": 0.6987231374196118,
+   "best_r": 1.4,
+   "best_r_x2": 1.2,
+   "leakage_curve": [
+    51.0,
+    26.250000000000007,
+    1.4999999999999987,
+    -23.25000000000001,
+    -48.00000000000001
+   ],
+   "moe": 0.5666100385784748,
+   "expansion_ids": {
+    "0.6": 0.495,
+    "1.0": 0.7967,
+    "1.4": 0.8617,
+    "2.2": 0.7267,
+    "3.0": 0.6617
+   }
+  }
+ },
+ "22202": {
+  "passed": 7,
+  "total": 8,
+  "checks": {
+   "R1_hard_gated_ungated": true,
+   "R2_learned_random_hard": true,
+   "R3_switching_regret": true,
+   "R4_hebbian_bounded": true,
+   "R5_rescaling_invariant": false,
+   "R6_leakage_monotone": true,
+   "R7_moe_between": true,
+   "R8_overshoot_drops": true
+  },
+  "values": {
+   "hard_gated": 15.725,
+   "hard_ungated": -63.74999999999999,
+   "learned_hard": 0.8489583333333334,
+   "random_best": 0.5177083333333333,
+   "regrets": {
+    "always_closure": 0.012066701008315714,
+    "never": 0.47770037992924175,
+    "switching": 0.0
+   },
+   "hebbian_base": 0.39298592903782525,
+   "hebbian_bounded": 0.7010080629177308,
+   "best_r": 1.4,
+   "best_r_x2": 1.2,
+   "leakage_curve": [
+    51.0,
+    26.250000000000007,
+    1.4999999999999987,
+    -23.25000000000001,
+    -48.00000000000001
+   ],
+   "moe": 0.5823137076641296,
+   "expansion_ids": {
+    "0.6": 0.61,
+    "1.0": 0.7883,
+    "1.4": 0.8517,
+    "2.2": 0.8,
+    "3.0": 0.7983
+   }
+  }
+ }
+}
